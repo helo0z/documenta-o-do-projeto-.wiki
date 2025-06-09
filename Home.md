@@ -9,7 +9,7 @@
 
 
 ## 2. Descrição do Projeto
-### O que é Chicken Scream? <br>
+### O que é Screaming Chicken? <br>
 Screaming Chicken é um jogo de plataforma runner 2D em que o personagem principal, uma galinha estilizada, corre automaticamente por um cenário horizontal repleto de obstáculos gerados de forma procedural. A principal inovação está no controle por voz: o jogador deve utilizar o microfone para emitir sons — como gritos, assobios ou qualquer ruído — para fazer a galinha pular e evitar colisões. A intensidade (volume) do som captado define a altura do salto, criando uma experiência interativa incomum que mistura jogabilidade clássica com controle vocal experimental.
 
 A proposta combina simplicidade de jogabilidade com um elemento caótico e cômico, estimulando a curiosidade e o engajamento de jogadores casuais, streamers e públicos mais jovens.
@@ -64,6 +64,7 @@ A proposta combina simplicidade de jogabilidade com um elemento caótico e cômi
 
 ### 2.3 Modos de Jogo Alternativos (Extras)
 * **Modo "Desafio":** <br>
+
   * Obstáculos mais frequentes, menor espaço entre eles.
   * Pontuação dobrada.  
   * Tempo limitado por fase (ex: 30 segundos por fase com obstáculos customizados). <br>
