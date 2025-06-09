@@ -90,24 +90,25 @@ A proposta combina simplicidade de jogabilidade com um elemento caótico e cômi
 
   
 ### 2.7 Arquitetura do Código
-chicken_scream/
-├── main.py           	 	# Inicialização e loop principal
-├── core/             		 # Lógica central
-│   ├── game.py        	# Gerenciador de estado do jogo
-│   ├── player.py      	# Comportamento da galinha
-│   └── obstacles.py   	# Geração de obstáculos
-├── audio/             		# Sistema de áudio
-│   ├── input.py       	# Captura do microfone
-│   └── effects.py     	# Efeitos sonoros
-├── ui/                		# Interface
-│   ├── renderer.py    	# Renderização gráfica
-│   ├── screens.py     	# Telas do jogo
-│   └── hud.py         	# Elementos de HUD
-└── utils/             		# Utilitários
-    ├── config.py      	# Configurações
-    ├── score.py       	# Gerenciamento de pontuações
-    └── assets.py      	# Carregamento de recursos
-
+```
+screaming_chicken/
+├── main.py              # Inicialização e loop principal
+├── core/                # Lógica central
+│   ├── game.py          # Gerenciador de estado do jogo
+│   ├── player.py        # Comportamento da galinha
+│   └── obstaculos.py    # Geração de obstáculos
+├── audio/               # Sistema de áudio
+│   ├── input.py         # Captura do microfone
+│   └── effect.py        # Efeitos sonoros
+├── ui/                  # Interface
+│   ├── renderer.py      # Renderização gráfica
+│   ├── screens.py       # Telas do jogo
+│   └── hud.py           # Elementos de HUD
+└── utils/               # Utilitários
+    ├── config.py        # Configurações
+    ├── score.py         # Gerenciamento de pontuações
+    └── assets.py        # Carregamento de recursos
+```
 
 
 ## 3. Etapas de Entrega
@@ -139,30 +140,34 @@ chicken_scream/
 * Documentação final.
 * Empacotamento para distribuição.
 
+
 ## 4. Requisitos Técnicos
 ### 4.1 Dependências
-Python <br>
-Copy <br>
-Download <br>
+Python 3.10+<br>
 pygame==2.5.2 <br>
 sounddevice==0.4.6 <br>
 numpy==1.26.0 <br>
 
+**Instalação recomendada:**
+```
+bash
+pip install pygame==2.5.2 sounddevice==0.4.6 numpy==1.26.0
+```
+
+
 ### 4.2 Easter Egg: Galinha Ninja
 **Como ativar:**
-1. Pular no mínimo 7 vezes consecutivas sem colidir
-2. No 7º pulo, clicar com o botão direito do mouse
+  1. Pular no mínimo 7 vezes consecutivas sem colidir
+  2. No 7º pulo, clicar com o botão direito do mouse <br>
 
 **Efeito:**
 Transformação visual em galinha ninja
 Invulnerabilidade temporária (5 segundos)
-Efeitos sonoros especiais
-
+Efeitos sonoros especiais. <br>
 **Implementação:**
-python
-Copy
-Download <br>
+Python <br>
 
+```
 class Player:
     def __init__(self):
         self.consecutive_jumps = 0
@@ -179,9 +184,20 @@ class Player:
     def activate_ninja_mode(self):
         # Implementação dos efeitos especiais
         pass
+```
 
 
+### 4.3 Testes e Validação
+  * Testes com microfones de diferentes qualidades.
+  * Avaliação de falsos positivos com ruído ambiente.
+  * Medição de tempo de resposta entre som e pulo. <br>
 
+### 4.4 Desafios Técnicos
+  * Latência na detecção de áudio em alguns sistemas.
+  * Otimização do consumo de CPU com Pygame + stream de som.
+  * Equilíbrio entre sensibilidade e ruído ambiente. <br>
+
+  
 ## 5. Considerações Finais
 O projeto será desenvolvido de forma iterativa, com testes constantes para garantir uma experiência de jogo estável, fluida e divertida. A introdução do Ovo de Páscoa traz um toque de surpresa, incentivando a curiosidade e a exploração por parte do jogador.
 Este documento será atualizado conforme o avanço do desenvolvimento, refletindo eventuais ajustes, melhorias e decisões tomadas ao longo do processo.
